@@ -25,7 +25,7 @@ code{display:block;font:clamp(11px,2vw,15px)/2 monospace;overflow-wrap:anywhere;
 .card div:last-child{background:#254cd4;color:white;padding:9px;border-radius:12px}
 .controls{align-items:center;justify-content:space-between;font-size:14px;font-weight:650;padding-left:8px}
 .controls button{background:white;border-radius:24px;padding:11px 18px}
-.guide{display:inline-block;margin:12px 18px 0 0}.build a:first-of-type{margin-right:24px}
+
 @keyframes drop{0%,20%{transform:translateY(-10px) rotate(-7deg)}65%,80%{transform:translateY(123px) scale(.32);opacity:0}100%{opacity:1}}
 @keyframes reveal{from{clip-path:inset(0 0 66% 0)}to{clip-path:inset(0)}}
 @keyframes fill{from{background-position:0 22%}to{background-position:0 78%}}
@@ -35,7 +35,7 @@ code{display:block;font:clamp(11px,2vw,15px)/2 monospace;overflow-wrap:anywhere;
 .running code{animation:reveal 2s steps(2,end) both}
 .running .cup{animation:fill 2.5s ease-in-out both}
 @media(max-width:830px){.tour{grid-template-columns:1fr;gap:16px;margin-top:24px}.choices button{padding:12px;font-size:20px}.choices small{font-size:15px}.platforms{gap:10px}nav{gap:11px;font-size:13px}.brand{gap:0;font-size:22px}.brand img{width:32px;border-radius:10px}#screen{height:260px}.player{padding:12px}}
-@media(max-width:370px){nav a:last-child{display:none}}
+
 .eyebrow{font-size:12px;color:#5546b4;font-weight:750;letter-spacing:.13em;margin-bottom:24px}
 .intro{margin-bottom:14px}.intro strong,.promise{color:#24213d}.promise{max-width:400px;margin:0 0 28px;font-weight:600}
 #showcase{padding:20px 12px;grid-template-columns:minmax(0,1fr);border-radius:36px}
@@ -67,3 +67,7 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}details{border-top:1px sol
 @keyframes grow{from{transform:scaleY(.12)}}@keyframes arrive{from{opacity:0;transform:translateY(12px)}}}
 @media(max-width:450px){.tabs button{font-size:13px;padding:0 9px}#phone article{padding:16px 12px}#phone header{font-size:18px}.bars{gap:2px}.bars span{width:6px}.summary{padding:12px}.summary strong{font-size:28px}#story{font-size:14px}#demo iframe{width:100%}}
 #phone p{font:14px/1.4 system-ui;margin:10px 0}#phone .diary .summary strong{font:700 26px system-ui;letter-spacing:-.04em}
+
+.portable{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+.portable p{font-size:18px;margin:0 0 16px}
+@media(max-width:830px){.portable{grid-template-columns:1fr;gap:22px}}
