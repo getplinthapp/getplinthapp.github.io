@@ -36,3 +36,34 @@ code{display:block;font:clamp(11px,2vw,15px)/2 monospace;overflow-wrap:anywhere;
 .running .cup{animation:fill 2.5s ease-in-out both}
 @media(max-width:830px){.tour{grid-template-columns:1fr;gap:16px;margin-top:24px}.choices button{padding:12px;font-size:20px}.choices small{font-size:15px}.platforms{gap:10px}nav{gap:11px;font-size:13px}.brand{gap:0;font-size:22px}.brand img{width:32px;border-radius:10px}#screen{height:260px}.player{padding:12px}}
 @media(max-width:370px){nav a:last-child{display:none}}
+.eyebrow{font-size:12px;color:#5546b4;font-weight:750;letter-spacing:.13em;margin-bottom:24px}
+.intro{margin-bottom:14px}.intro strong,.promise{color:#24213d}.promise{max-width:400px;margin:0 0 28px;font-weight:600}
+#showcase{padding:20px 12px;grid-template-columns:minmax(0,1fr);border-radius:36px}
+.tabs,.playback{display:flex;align-items:center;background:#faf9f5;border-radius:28px;padding:4px}
+.tabs button,.playback button{font-size:14px;font-weight:650;border-radius:24px;padding:0 15px;min-height:40px}
+.tabs button[aria-pressed=true]{background:#26233e;color:white}
+#phone{width:min(316px,98%);height:428px;border:7px solid #222039;border-radius:38px;box-shadow:0 18px 35px #20165030;background:#fcfcf7;overflow:auto;margin:18px 0;scrollbar-width:none;letter-spacing:-.02em}
+#phone article{padding:18px 17px;min-height:100%;display:flex;flex-direction:column}
+#phone header,.record,.summary{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#phone header{font-size:21px;font-weight:750;letter-spacing:-.05em}
+#phone i{font:600 12px system-ui;color:#195344;background:#d0f2e3;padding:6px 10px;border-radius:16px}
+.summary{background:#2d2854;color:#fff;border-radius:19px;padding:16px;margin:16px 0;font-size:13px;min-height:100px}
+.summary strong{display:block;font-size:32px;letter-spacing:-.06em}
+.bars{height:58px;display:flex;gap:4px;align-items:end}.bars span{width:8px;background:#a8ead5;border-radius:6px;transform-origin:bottom}
+.record{font-size:14px;padding:10px 0;border-bottom:1px solid #e6e5e3}.record b{margin-right:auto}.record span{background:#eae7ff;border-radius:10px;width:32px;text-align:center;line-height:32px;font-size:18px}
+#phone footer{width:100%;display:block;text-align:center;font-size:13px;font-weight:650;padding:11px 4px;background:#eae8ff;color:#393071;border:0;border-radius:14px;margin-top:auto}
+#phone .stock .summary{background:#155348}#phone .stock .record span,#phone .stock footer{background:#cff1df;color:#174f40}
+#phone .diary{background:#fff6e8}#phone .diary header{font-family:Georgia,serif;font-size:26px}
+#phone .diary footer{background:#f7dbbb;color:#693512}
+.entry{padding:12px 0;font:16px/1.4 Georgia,serif;border-bottom:1px solid #e4d1c1}.entry time{display:block;font:700 11px system-ui;color:#925230;margin-bottom:5px}
+.week{display:flex;justify-content:space-around;margin:16px 0;background:#fff;border-radius:14px;padding:12px 2px}
+.week span{font-size:13px;text-align:center}.week b{display:block;width:28px;line-height:28px;border-radius:50%}.week .marked{background:#ab512d;color:#fff}
+.playback button{font-size:23px;min-width:44px}#toggle{font-size:14px;min-width:78px}#story{font-weight:700;font-size:16px;margin-top:10px;text-align:center;text-wrap:balance;min-height:3.1em;max-width:365px}.sim{font-size:12px;color:#383351;text-align:center}
+#demo{display:flex;align-items:center;justify-content:space-evenly;gap:34px;flex-wrap:wrap}#demo div{max-width:420px}
+summary{cursor:pointer;padding:12px 0;font-weight:600}details{border-top:1px solid #ffffff35}pre{overflow:auto;font-size:14px;padding:15px;background:#151329;color:#b5e4d7;border-radius:12px}
+@media(prefers-reduced-motion:no-preference){
+#phone .new,#phone footer,#phone .week{animation:arrive .55s ease-out both}
+.bars span{animation:grow .65s ease-out both}
+@keyframes grow{from{transform:scaleY(.12)}}@keyframes arrive{from{opacity:0;transform:translateY(12px)}}}
+@media(max-width:450px){.tabs button{font-size:13px;padding:0 9px}#phone article{padding:16px 12px}#phone header{font-size:18px}.bars{gap:2px}.bars span{width:6px}.summary{padding:12px}.summary strong{font-size:28px}#story{font-size:14px}#demo iframe{width:100%}}
+#phone p{font:14px/1.4 system-ui;margin:10px 0}#phone .diary .summary strong{font:700 26px system-ui;letter-spacing:-.04em}

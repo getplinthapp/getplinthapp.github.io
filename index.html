@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plinth — A home for your mini-apps</title>
-<meta name="description" content="Keep small web apps on your phone with Plinth. Try a working mini-app, download its HTML and make it your own.">
+<meta name="description" content="Run HTML mini-apps offline. Keep your own SQLite data, make backups and update your apps without signing up for hosting.">
 <link rel="icon" href="plinth.svg">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#1e1c32;font:16px/1.55 system-ui,sans-serif}main,nav,footer{width:min(1140px,89%);margin:auto}nav,footer,.brand,.actions{display:flex;align-items:center;gap:22px}nav,footer{justify-content:space-between;padding:24px 0}a{color:inherit;font-weight:600;text-underline-offset:5px}nav a,footer a{text-decoration:none}.brand{font-size:29px;font-weight:750;letter-spacing:-1.6px;gap:4px}.brand img{width:52px;background:#25213f;border-radius:16px;margin-right:6px}
@@ -14,15 +14,25 @@ section,footer{border-top:1px solid #d9d7de}section{padding:68px 0}h2{font-size:
 @media(max-width:830px){.hero,.steps{grid-template-columns:1fr}.hero{gap:40px;padding:24px 0 48px}.intro{max-width:540px}.stage{padding-top:26px}.steps{gap:22px}.steps b{margin-bottom:14px}nav{font-size:14px}.brand{font-size:24px}.brand img{width:40px;border-radius:12px}section{padding:42px 0}.actions{font-size:15px}.button{padding:14px 18px}}
 </style><link rel="stylesheet" href="tour.css"></head><body>
 <nav><span class="brand"><img src="plinth.svg" alt="">plinth</span><a href="guide.html">Creator guide</a><a href="https://github.com/getplinthapp">GitHub ↗</a></nav>
-<main><div class="hero"><div><h1>Little apps.<br><em>All yours.</em></h1>
-<p class="intro">Plinth gives your favorite little web apps a home on your phone. Import an HTML file, open it offline, and decide what it can access.</p>
-<div class="actions"><a class="button" href="mailto:hi.plinth@gmail.com?subject=Plinth%20early%20access&amp;body=Hi%20Plinth%2C%20I%27d%20like%20to%20try%20the%20preview.%20My%20platform%20is%20">Request early access ↗</a><a href="#how">See how it works ↓</a></div>
+<main><div class="hero"><div><div class="eyebrow">LOCAL-FIRST · OFFLINE BY DESIGN</div><h1>Little apps.<br><em>All yours.</em></h1>
+<p class="intro">Turn an HTML file from your favorite AI or a developer into an everyday app on your phone. <strong>You own your data.</strong> Run offline, keep records on your device and take a backup whenever you want.</p>
+<p class="promise">No hosting signup. No server to manage. No Plinth account required.</p><div class="actions"><a class="button" href="mailto:hi.plinth@gmail.com?subject=Plinth%20early%20access&amp;body=Hi%20Plinth%2C%20I%27d%20like%20to%20try%20the%20preview.%20My%20platform%20is%20">Request early access ↗</a><a href="#demo">Try a mini-app ↓</a></div>
 <small class="platforms"><span>Android · Coming soon</span><span>iOS · In development</span></small></div>
-<div class="stage" id="demo"><iframe src="water.html" title="Interactive Water break demo"></iframe><span class="caption">↑ Try it here · Tap Add a glass</span></div></div>
-<section id="how"><h2>From a file to your phone.</h2>
+<div class="stage" id="showcase">
+<div class="tabs" aria-label="Choose a sample app" role="group"><button>Expenses</button><button>Inventory</button><button>Journal</button></div>
+<div id="phone" aria-label="Simulated mini-app screen"></div>
+<div class="playback"><button id="back" aria-label="Previous scene">‹</button><button id="toggle">Pause</button><button id="forward" aria-label="Next scene">›</button></div>
+<div id="story"></div><div class="sim">Illustration with sample data · No real records</div>
+</div></div>
+<section class="benefits"><h2>Your app changes.<br><em>Your records stay.</em></h2>
+<div class="steps">
+<article><b>01</b><h3>Save on your phone</h3><p>Record a fare on the train without a signal. A mini-app can use its own SQLite database to keep expenses between visits. Choose Open offline to restrict its internet access.</p></article>
+<article><b>02</b><h3>Keep a copy</h3><p>Close your app and export its SQLite, localStorage and IndexedDB data to a ZIP you control. Keep it private because it’s unencrypted. Save the app file separately. Restoring replaces the destination’s records.</p></article>
+<article><b>03</b><h3>Give it a new look</h3><p>Ask your AI to add a calendar to your journal while preserving its data format. Back up first, then update the same installation. Plinth keeps its storage. The new code needs to understand your existing records.</p></article></div></section>
+<section id="how"><h2>Made an app with AI?<br>Here’s what comes next.</h2>
 <div class="tour">
 <div class="choices">
-<button aria-pressed="true"><b>01</b><span>Add a file<small>Choose an HTML file or ZIP. Plinth saves a copy in your library.</small></span></button>
+<button aria-pressed="true"><b>01</b><span>Add a file<small>Ask your AI for a self-contained HTML file. Choose Add in Plinth to save it in your library.</small></span></button>
 <button aria-pressed="false"><b>02</b><span>Look inside<small>Open App details to read the code before you run it.</small></span></button>
 <button aria-pressed="false"><b>03</b><span>Open offline<small>Use bundled apps without internet access. Decide which permissions to allow for each app.</small></span></button>
 </div>
@@ -34,6 +44,24 @@ section,footer{border-top:1px solid #d9d7de}section{padding:68px 0}h2{font-size:
 </div>
 <div class="controls"><span id="step">1 / 3</span><button id="play">Play tour</button></div>
 </div></div></section>
-<section class="build"><h2>Start with HTML.</h2><p>Water break fits in one file. Open it in a text editor, change the illustration or colors, then refresh your browser. No build step or SDK required.</p><a href="water.html" download>Download Water break ↓</a> <a class="guide" href="guide.html">Read the creator guide →</a></section></main>
+<section id="demo"><div><h2>Try a little app.</h2><p>Water break runs right here in your browser. Tap Add a glass, undo it, or download the single HTML file and open it offline. The embedded demo resets on reload.</p><a href="water.html" download>Download Water break ↓</a></div><iframe loading="lazy" src="water.html" title="Interactive Water break demo"></iframe></section>
+<section class="build"><h2>Start with HTML.</h2><p>Use standard web APIs for IndexedDB, files and sharing. Detect Plinth’s optional SQLite and local reminder APIs when you need them. No SDK required.</p>
+<details open><summary>Save an expense in Plinth</summary><pre><code>const db = window.plinth?.sqlite;
+if (!db) throw new Error("Open in Plinth");
+await db.batch([
+  { sql: "CREATE TABLE IF NOT EXISTS expenses (item TEXT, cents INTEGER)" },
+  { sql: "INSERT INTO expenses VALUES (?, ?)", params: ["Train", 350] }
+]);</code></pre></details>
+<details><summary>Share a summary</summary><pre><code>// Run from a button tap
+if (navigator.share) {
+  await navigator.share({ text: "3 items in stock" });
+}</code></pre></details>
+<details><summary>Read a local file</summary><pre><code>&lt;input type="file" accept=".txt"&gt;
+&lt;script&gt;
+document.querySelector("input").onchange = async event =&gt; {
+  const file = event.target.files[0];
+  if (file) document.body.append(await file.text());
+};
+&lt;/script&gt;</code></pre></details> <a class="guide" href="guide.html">Read the creator guide →</a></section></main>
 <footer><strong>Plinth</strong><a href="https://github.com/getplinthapp">GitHub ↗</a><a href="mailto:hi.plinth@gmail.com">hi.plinth@gmail.com</a></footer>
-<script src="tour.js"></script></body></html>
+<script src="showcase.js"></script><script src="tour.js"></script></body></html>
