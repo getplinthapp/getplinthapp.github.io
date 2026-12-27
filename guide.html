@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plinth · Creator guide</title><link rel="icon" href="plinth.svg">
+<style>
+*{box-sizing:border-box}body{width:min(720px,88%);margin:36px auto 88px;background:#faf9f5;color:#24213d;font:18px/1.65 system-ui}nav a{display:flex;align-items:center;text-decoration:none;color:inherit;gap:12px}img{width:44px;background:#24213d;border-radius:14px}a{color:#5546b4;font-weight:650}h1,h2{line-height:1.08;letter-spacing:-.05em;margin:1.6em 0 .5em}h1{font-size:clamp(44px,7vw,66px)}pre{background:#24213d;color:#b5e4d7;padding:24px;border-radius:22px;font-size:15px;overflow:auto}li{margin-bottom:14px}blockquote{margin:0;padding:24px;border-radius:24px;background:#e5e1fb}
+</style></head><body>
+<nav><a href="./"><img src="plinth.svg" alt="">Plinth / Home</a></nav>
+<main><h1>Build your first mini-app.</h1>
+<p>Start with a small task you do often. A counter for rows of knitting, a shopping list or a timer can fit in one HTML file.</p>
+<h2>1. Try a working example</h2>
+<p><a href="water.html" download>Download Water break</a> and open it in your browser. Add a glass, then try undo. Open the same file in a text editor, change the heading, save it and refresh the page.</p>
+<h2>2. Make it yours</h2>
+<p>For a tiny counter, save this as <code>counter.html</code> and open it in a browser.</p>
+<pre><code>&lt;!doctype html&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;Row counter&lt;/title&gt;
+&lt;button style="padding:18px;font-size:20px"&gt;Add a row&lt;/button&gt;
+&lt;output aria-live="polite"&gt;0&lt;/output&gt;
+&lt;script&gt;
+  const rows = document.querySelector('output');
+  document.querySelector('button').onclick = () =&gt; {
+    rows.value = Number(rows.value) + 1;
+  };
+&lt;/script&gt;</code></pre>
+<p>This example resets on reload. Prefer an AI assistant? Try this prompt.</p>
+<blockquote>Make a knitting row counter in one self-contained HTML file. Include large Add and Undo buttons. Save the count locally, warn me if saving fails and ask before resetting. Make it work offline without external libraries.</blockquote>
+<h2>3. Prepare for Plinth</h2>
+<ul><li>Keep styles and scripts inline for a single file. For a ZIP, put <code>index.html</code> at the root with all assets and use relative paths.</li>
+<li>Use standard web APIs first. Check that each feature exists and handle permission denial. Only request access after the user chooses the action.</li>
+<li>Bundle everything needed for offline use. Packaged pages start without a service worker. Avoid remote scripts and never include secret keys.</li>
+<li>Use localStorage for small preferences or IndexedDB for structured records. Storage can fail. Offer an export for important data.</li></ul>
+<h2>4. Test the installed copy</h2>
+<p>When you have access to Plinth, choose <b>Add → HTML or ZIP file</b>. Inspect the files under <b>App details → View source code</b>. Open offline, try the main task, then close and reopen. Before updating an existing app, back up its data and test with a separate copy.</p>
+<p><a href="./#demo">Try the live demo</a> · <a href="mailto:hi.plinth@gmail.com?subject=Plinth%20early%20access">Request early access</a></p></main></body></html>

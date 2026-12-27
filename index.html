@@ -12,17 +12,28 @@
 iframe{width:min(82%,310px);height:505px;border:7px solid #222039;border-radius:42px;background:#f7f9ff;box-shadow:0 19px 30px #20165030}.caption{font-size:14px;font-weight:650;margin-top:20px;background:#faf9f5;padding:6px 15px;border-radius:30px}
 section,footer{border-top:1px solid #d9d7de}section{padding:68px 0}h2{font-size:clamp(42px,5vw,66px)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:48px}h3{font-size:27px;letter-spacing:-1px}.steps b{display:grid;place-items:center;width:42px;aspect-ratio:1;background:#ded9ff;border-radius:14px;margin-bottom:24px}.steps article:nth-child(2) b{background:#b5e4d7}.steps article:last-child b{background:#ffddac}.build{background:#24213d;color:white;border-radius:32px;padding:clamp(26px,5vw,64px);margin-bottom:62px}.build p{color:#dad7ef;font-size:18px;max-width:600px}.build a{color:#b5e4d7}footer{font-size:14px;flex-wrap:wrap}a:hover{text-decoration:underline}
 @media(max-width:830px){.hero,.steps{grid-template-columns:1fr}.hero{gap:40px;padding:24px 0 48px}.intro{max-width:540px}.stage{padding-top:26px}.steps{gap:22px}.steps b{margin-bottom:14px}nav{font-size:14px}.brand{font-size:24px}.brand img{width:40px;border-radius:12px}section{padding:42px 0}.actions{font-size:15px}.button{padding:14px 18px}}
-</style></head><body>
-<nav><span class="brand"><img src="plinth.svg" alt="">plinth</span><a href="https://github.com/getplinthapp">GitHub ↗</a></nav>
+</style><link rel="stylesheet" href="tour.css"></head><body>
+<nav><span class="brand"><img src="plinth.svg" alt="">plinth</span><a href="guide.html">Creator guide</a><a href="https://github.com/getplinthapp">GitHub ↗</a></nav>
 <main><div class="hero"><div><h1>Little apps.<br><em>All yours.</em></h1>
 <p class="intro">Plinth gives your favorite little web apps a home on your phone. Import an HTML file, open it offline, and decide what it can access.</p>
-<div class="actions"><a class="button" href="water.html" download>Download sample ↓</a><a href="#how">How it works</a></div>
-<small>Plinth is in development for Android and iOS.<br>The sample runs in your browser today.</small></div>
-<div class="stage"><iframe src="water.html" title="Interactive Water break demo"></iframe><span class="caption">↑ Try it here · Tap Add a glass</span></div></div>
-<section id="how"><h2>From a file to your phone.</h2><div class="steps">
-<article><b>01</b><h3>Pick a mini-app</h3><p>Try Water break above, write your own habit tracker, or ask an AI assistant to make one as a single HTML file.</p></article>
-<article><b>02</b><h3>Add it to Plinth</h3><p>Choose Add and select your HTML file or ZIP. Plinth keeps a copy in your library. You can inspect the source before opening it.</p></article>
-<article><b>03</b><h3>Choose what it can do</h3><p>Open offline for a fully bundled app. Review requests for features like the camera or notifications one app at a time.</p></article></div></section>
-<section class="build"><h2>Start with HTML.</h2><p>Water break fits in one file. Open it in a text editor, change the illustration or colors, then refresh your browser. No build step or SDK required.</p><a href="water.html" download>Get the example source ↓</a></section></main>
-<footer><strong>Plinth</strong><a href="mailto:hi.plinth@gmail.com">hi.plinth@gmail.com</a></footer>
-</body></html>
+<div class="actions"><a class="button" href="mailto:hi.plinth@gmail.com?subject=Plinth%20early%20access&amp;body=Hi%20Plinth%2C%20I%27d%20like%20to%20try%20the%20preview.%20My%20platform%20is%20">Request early access ↗</a><a href="#how">See how it works ↓</a></div>
+<small class="platforms"><span>Android · Coming soon</span><span>iOS · In development</span></small></div>
+<div class="stage" id="demo"><iframe src="water.html" title="Interactive Water break demo"></iframe><span class="caption">↑ Try it here · Tap Add a glass</span></div></div>
+<section id="how"><h2>From a file to your phone.</h2>
+<div class="tour">
+<div class="choices">
+<button aria-pressed="true"><b>01</b><span>Add a file<small>Choose an HTML file or ZIP. Plinth saves a copy in your library.</small></span></button>
+<button aria-pressed="false"><b>02</b><span>Look inside<small>Open App details to read the code before you run it.</small></span></button>
+<button aria-pressed="false"><b>03</b><span>Open offline<small>Use bundled apps without internet access. Decide which permissions to allow for each app.</small></span></button>
+</div>
+<div class="player">
+<div id="screen" aria-hidden="true">
+<div class="scene"><div class="file">&lt;/&gt;<strong>water.html</strong></div><div class="tray"><img src="plinth.svg" alt="">My library</div></div>
+<div class="scene" hidden><div class="editor"><strong>Source code</strong><p>water.html · Read only</p><code>&lt;title&gt;Water break&lt;/title&gt;<br>&lt;h1&gt;Water break&lt;/h1&gt;<br>&lt;p&gt;Today’s glasses&lt;/p&gt;</code></div></div>
+<div class="scene" hidden><div class="card"><span>✓ Offline</span><strong>Water break</strong><div class="cup"></div><div>+ Add a glass</div></div></div>
+</div>
+<div class="controls"><span id="step">1 / 3</span><button id="play">Play tour</button></div>
+</div></div></section>
+<section class="build"><h2>Start with HTML.</h2><p>Water break fits in one file. Open it in a text editor, change the illustration or colors, then refresh your browser. No build step or SDK required.</p><a href="water.html" download>Download Water break ↓</a> <a class="guide" href="guide.html">Read the creator guide →</a></section></main>
+<footer><strong>Plinth</strong><a href="https://github.com/getplinthapp">GitHub ↗</a><a href="mailto:hi.plinth@gmail.com">hi.plinth@gmail.com</a></footer>
+<script src="tour.js"></script></body></html>

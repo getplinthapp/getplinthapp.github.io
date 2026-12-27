@@ -1,0 +1,38 @@
+nav .brand{margin-right:auto}
+.platforms,.controls{display:flex;gap:16px;flex-wrap:wrap}
+.platforms span:before{content:"";display:inline-block;background:#42987c;border-radius:50%;width:9px;height:9px;margin-right:6px}
+.platforms span+span:before{background:#9480dc}
+.tour{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin-top:44px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.choices button{display:flex;width:100%;text-align:left;align-items:flex-start;gap:18px;font-size:23px;font-weight:700;letter-spacing:-.04em;padding:20px;border-radius:24px}
+.choices button[aria-pressed=true]{background:#edeafc}
+.choices small{margin-top:5px;font-size:16px;font-weight:400;letter-spacing:normal;color:#524e65}
+.choices b{font-size:15px;display:grid;place-items:center;flex:none;width:40px;height:40px;background:#26233e;color:white;border-radius:14px}
+.player{background:#d4eee5;border-radius:32px;padding:18px}
+#screen{position:relative;height:300px}
+.scene{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:28px}
+[hidden]{display:none}
+.file,.tray,.editor,.card{box-shadow:0 12px 22px #194d4220;border-radius:22px;padding:20px;background:white;text-align:center}
+.file{font:bold 36px monospace;color:#5546b4;transform:rotate(-7deg)}
+.file strong{display:block;font:600 15px system-ui;color:#222039;margin-top:12px}
+.tray{color:white;background:#25213f;display:flex;align-items:center;gap:14px;padding:12px 24px;font-weight:600}
+.tray img{width:48px}
+.editor{background:#24213d;color:white;text-align:left;width:min(100%,350px)}
+.editor p{color:#ddd8ff;font-size:14px}
+code{display:block;font:clamp(11px,2vw,15px)/2 monospace;overflow-wrap:anywhere;color:#b5e4d7}
+.card{width:210px}.card span{font-size:14px;color:#23664c}.card strong{display:block;font-size:22px}
+.cup{margin:16px auto;width:74px;height:92px;border:4px solid #222039;border-radius:6px 6px 20px 20px;background:linear-gradient(transparent 50%,#508dff 50%) 0 70%/100% 200%}
+.card div:last-child{background:#254cd4;color:white;padding:9px;border-radius:12px}
+.controls{align-items:center;justify-content:space-between;font-size:14px;font-weight:650;padding-left:8px}
+.controls button{background:white;border-radius:24px;padding:11px 18px}
+.guide{display:inline-block;margin:12px 18px 0 0}.build a:first-of-type{margin-right:24px}
+@keyframes drop{0%,20%{transform:translateY(-10px) rotate(-7deg)}65%,80%{transform:translateY(123px) scale(.32);opacity:0}100%{opacity:1}}
+@keyframes reveal{from{clip-path:inset(0 0 66% 0)}to{clip-path:inset(0)}}
+@keyframes fill{from{background-position:0 22%}to{background-position:0 78%}}
+@keyframes appear{from{transform:translateY(10px);opacity:.25}}
+.running .scene{animation:appear .35s ease-out}
+.running .file{animation:drop 4s ease-in-out}
+.running code{animation:reveal 2s steps(2,end) both}
+.running .cup{animation:fill 2.5s ease-in-out both}
+@media(max-width:830px){.tour{grid-template-columns:1fr;gap:16px;margin-top:24px}.choices button{padding:12px;font-size:20px}.choices small{font-size:15px}.platforms{gap:10px}nav{gap:11px;font-size:13px}.brand{gap:0;font-size:22px}.brand img{width:32px;border-radius:10px}#screen{height:260px}.player{padding:12px}}
+@media(max-width:370px){nav a:last-child{display:none}}
