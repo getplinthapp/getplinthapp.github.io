@@ -11,8 +11,8 @@ function render(){
   });
   tour.classList.toggle('running',running);
   play.textContent=auto?'Pause tour':'Play tour';
-  document.querySelector('#step').textContent=(current+1)+' / 3';
-  if(running)timer=setTimeout(()=>{current=(current+1)%steps.length;render()},4500);
+  document.querySelector('#step').textContent=(current+1)+' / '+steps.length;
+  if(running)timer=setTimeout(()=>{current=(current+1)%steps.length;render()},5200);
 }
 steps.forEach((button,i)=>button.onclick=()=>{current=i;auto=false;render()});
 play.onclick=()=>{auto=!auto;render()};
