@@ -1,228 +1,231 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Plinth — A mobile home for HTML apps</title>
-<meta name="description" content="Bring standalone HTML apps to your phone. Run offline on iOS and Android without setting up hosting. Join the Plinth early preview.">
-<style>/*MIT License
-
-Copyright (c) Tailwind Labs, Inc.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-ISC License
-
-Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
-
-Permission to use, copy, modify, and/or distribute this software for any
-purpose with or without fee is hereby granted, provided that the above
-copyright notice and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
-WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
-MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
-ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
-WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
-ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
-OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-*/
-*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.\!visible{visibility:visible!important}.visible{visibility:visible}.absolute{position:absolute}.sticky{position:sticky}.top-0{top:0}.z-20{z-index:20}.float-right{float:right}.mb-3{margin-bottom:.75rem}.ml-1{margin-left:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scroll-mt-24{scroll-margin-top:6rem}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-10{gap:2.5rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.text-center{text-align:center}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-
-:root{color-scheme:dark;--blue:#38bdf8;--amber:#f59e0b;--line:#27272a;--ease:cubic-bezier(.22,1,.36,1);scroll-behavior:smooth}
-body{background:#09090b;color:#f6f6f7;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0}
-.wrap{width:min(1190px,89%);margin:auto}a,button,input{transition:background .3s,color .3s,transform .35s var(--ease)}button,a{touch-action:manipulation}button:active,.cta:active{transform:scale(.96)}:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-header{background:#09090be8;backdrop-filter:blur(20px);border-bottom:1px solid #ffffff10}
-nav{height:80px}.brand{font-size:26px;letter-spacing:-1.4px;font-weight:700}.brand svg{width:38px;height:38px}
-.tag,.mono,.eyebrow{font:600 11px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.09em;text-transform:uppercase}
-.tag{color:#fbb94c;border:1px solid #f59e0b35;padding:4px 8px;border-radius:6px;background:#f59e0b0c;font-size:10px}
-.cta{display:inline-flex;justify-content:center;align-items:center;gap:10px;background:#f4f4f5;color:#101114;border-radius:12px;padding:0 20px;height:50px;font-weight:650;font-size:15px;white-space:nowrap;box-shadow:0 1px 0 #fff6 inset}
-.cta:hover{background:#bae6fd;transform:translateY(-2px)}nav .cta{height:42px;font-size:14px;background:#1b1b20;color:#fafafa;border:1px solid #35353b;box-shadow:none}nav .cta:hover{background:#303036}
-.lucide{width:19px;height:19px;flex:none;display:inline-block;vertical-align:middle}
-.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 39% 63% at 75% 43%,#0e3d58a6,transparent);z-index:-2}
-.layout{grid-template-columns:1.08fr 1fr;min-height:720px;padding:50px 0 46px;gap:22px}
-.eyebrow{color:#a3dfff;display:flex;align-items:center;gap:11px;flex-wrap:wrap;letter-spacing:.06em}.eyebrow i,.dot{width:5px;height:5px;background:var(--amber);border-radius:50%;display:inline-block}
-h1,h2,h3{font-weight:650;letter-spacing:-.058em;line-height:1.04}h1{font-size:clamp(58px,5.9vw,84px);margin:26px 0 24px}h1 span{color:var(--blue)}.lede{color:#b3b3be;font-size:clamp(17px,1.42vw,20px);line-height:1.6;max-width:535px;letter-spacing:-.014em}
-form{max-width:520px;margin-top:32px}.field{border:1px solid #36363c;border-radius:17px;background:#161619;padding:5px;display:flex;align-items:center;gap:10px}.field:focus-within{border-color:var(--blue)}.field>svg{margin-left:12px;color:#9999a6}.field input{background:none;border:0;outline:none;min-width:0;width:100%;padding:10px 0;font-size:16px}.field input::placeholder{color:#94949f}.note{font-size:13px;color:#9898a5;margin-top:12px}.note a{text-decoration:underline;color:#cbd5e1}
-.ready .cta{background:#a7f3d0}.ready .cta svg{animation:pop .45s var(--ease)}
-.stage{position:relative;isolation:isolate;min-width:0;display:grid;justify-items:center;align-content:center}
-.stage:before{content:"";position:absolute;inset:-35px -80px 0;z-index:-2;background:radial-gradient(#98d6ff55 .75px,transparent 1px) 0 0/19px 19px;mask-image:radial-gradient(ellipse,#000,transparent 73%)}
-.orbit{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);width:94%;aspect-ratio:1;border:1px solid #70caff21;border-radius:50%;box-shadow:0 0 0 46px #38bdf804,0 0 0 47px #38bdf812;z-index:-1}
-.orbit:before,.orbit:after{content:"";position:absolute;top:49%;width:11px;height:11px;border:1px solid var(--blue);border-radius:50%;box-shadow:0 0 15px var(--blue);background:#0c2131;left:-6px}.orbit:after{left:auto;right:-6px}
-.phone{position:relative;width:278px;height:543px;border-radius:47px;background:linear-gradient(115deg,#70737a,#1e2024 26%,#737782 61%,#36393f 90%);padding:3px;box-shadow:0 40px 70px #0009,0 0 0 1px #000,0 1px 2px #ffffffa1 inset}
-.phone:after{content:"";position:absolute;right:-2px;top:140px;width:3px;height:56px;background:#666970;border-radius:4px}
-.screen{height:100%;position:relative;overflow:hidden;border:6px solid #050506;border-radius:44px;background:#111216}
-.status{position:absolute;top:12px;inset-inline:19px;font-size:11px;font-weight:bold;z-index:4}.status:before{content:"";position:absolute;top:-4px;left:50%;transform:translateX(-50%);background:black;width:76px;height:22px;border-radius:15px}.status svg{width:15px;height:15px}.screen:after{content:"";position:absolute;bottom:6px;height:4px;left:33%;width:34%;border-radius:4px;background:#fff;z-index:4}
-.scene{position:absolute;inset:0;padding:51px 16px 22px;display:none}.active{display:block}.scene h3{font-size:24px;letter-spacing:-.045em}.scene p{font-size:12px;color:#aaaebb}
-.shelf{background:linear-gradient(175deg,#202128,#0f1014 60%)}
-.import{display:grid;place-items:center;height:180px;border:1px dashed #ffffff30;margin:20px 0;border-radius:22px;background:#ffffff03}
-.file{background:linear-gradient(150deg,#343741,#1c1d23);border:1px solid #ffffff32;box-shadow:0 16px 21px #0006;border-radius:18px;padding:17px 22px;display:grid;justify-items:center;font-size:13px;gap:8px;transform:rotate(-6deg);font-weight:600}
-.file svg{width:49px;height:49px;color:#ffbb4a}.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 8px;text-align:center;font-size:10px;margin-top:13px}.icon{width:52px;height:52px;display:grid;place-items:center;border-radius:15px;margin:0 auto 5px;background:linear-gradient(140deg,#ffd588,#ec8213);color:#532b07;box-shadow:inset 0 1px 1px #fff7,0 3px 6px #0003}.icon svg{width:26px;height:26px}
-.aqua{background:linear-gradient(145deg,#64dcff,#1464ed);color:white}.aqua svg{fill:#fff4}.mint{background:linear-gradient(145deg,#b4ffec,#42bf9c);color:#154236}.pink{background:linear-gradient(145deg,#fbb7cb,#e34e78);color:white}.purple{background:linear-gradient(145deg,#c4b5fd,#8658f4);color:white}.gray{background:linear-gradient(145deg,#fbfbff,#99a2b6);color:#232632}
-.hydrate{background:radial-gradient(ellipse at 50% 40%,#123a56,#071627 65%);transform-origin:50% 66%;text-align:center}
-.hydrate h3{text-align:left;font-size:20px}.ring{position:relative;display:grid;place-items:center;aspect-ratio:1;margin:24px auto 13px;width:202px}.ring>svg{position:absolute;inset:0;transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:8;stroke:#193d57}.ring .arc{stroke:var(--blue);stroke-dasharray:70 100;stroke-linecap:round}
-.reading svg{display:block;margin:0 auto 5px;color:#67dcff;width:30px;height:30px;fill:#38bdf840}.reading strong{font-size:39px;letter-spacing:-2px;line-height:1.1}.reading p{color:#a2cfe7}
-.week{display:flex;justify-content:space-between;margin:19px auto;font-size:11px;max-width:210px}.week span{display:grid;gap:6px;color:#a7c1d4}.week b{background:#1c3445;color:#79e1ff;border-radius:50%;width:24px;line-height:24px}
-.add{background:#38bdf8;color:#032333;font-weight:700;padding:12px;border-radius:15px;font-size:14px}.saved{font-size:12px;color:#79ebc1;margin-top:14px}.saved svg{width:15px}
-.home{background:radial-gradient(ellipse at -15% 105%,#ff9853,transparent 62%),radial-gradient(ellipse at 115% 50%,#6468db,transparent 65%),linear-gradient(160deg,#112033,#233978 47%,#5c3039)}
-.widget{background:linear-gradient(120deg,#092339ee,#152941ef);padding:16px;border-radius:23px;margin-top:12px;border:1px solid #ffffff25;box-shadow:0 9px 23px #0003;font-size:12px}.widget svg{color:var(--blue)}.widget strong{font-size:28px;letter-spacing:-1px}.track{background:#ffffff1c;height:8px;border-radius:10px;margin-top:8px;overflow:hidden}.track i{display:block;height:100%;border-radius:inherit;background:var(--blue);width:70%}
-.dock{position:absolute;bottom:24px;inset-inline:12px;background:#ffffff30;border:1px solid #fff2;padding:10px;display:flex;justify-content:space-around;border-radius:24px}.dock .icon{margin:0;width:46px;height:46px}.home .apps{margin-top:24px}
-.pills{display:flex;gap:5px;margin:24px 0 10px;position:relative}.pills button,.platform button{border:1px solid #323239;border-radius:30px;background:#141417;padding:10px 14px;font-size:13px;font-weight:550;color:#b5b5bf}.pills button[aria-pressed=true],.platform button[aria-pressed=true]{color:#a9e6ff;background:#0c2736;border-color:#22749a}.pills button:hover,.platform button:hover{border-color:var(--blue)}.pills svg{width:14px;height:14px}.preview{color:#a1a1ac;font-size:12px;text-align:center}
-section{padding:100px 0}h2{font-size:clamp(38px,4.4vw,62px);max-width:810px;text-wrap:balance;margin:16px 0 42px}.mono{color:var(--amber)}.tile,.signup{border:1px solid var(--line);background:#141417;border-radius:26px;padding:26px;min-width:0}.tile h3,.flow h3{font-size:24px;letter-spacing:-.04em;line-height:1.14;margin-bottom:14px}.tile p,.flow p,.signup p{color:#acacb7;line-height:1.6}.visual{height:160px;border-radius:18px;background:radial-gradient(ellipse,#1d2431,#101013);display:grid;place-items:center;position:relative;margin-bottom:26px;border:1px solid #ffffff08}.visual>.file,.morph{position:absolute}.visual .file{padding:12px 18px;transform:none}.visual .file svg{height:30px}.morph{display:flex;gap:15px}
-.switch,.mini{background:#282930;border:1px solid #39393e;border-radius:20px;padding:14px 18px;font-weight:600;font-size:14px}.switch i{display:block;background:var(--amber);width:43px;height:25px;border-radius:25px;padding:3px}.switch i:after{content:"";display:block;background:white;border-radius:100%;width:19px;height:19px;transform:translateX(18px)}.pulse{background:#52d7aa;width:8px;height:8px;border-radius:50%;margin-right:8px}.mini{width:185px}.mini button{border-radius:12px;background:#38bdf82b;color:#72d2ff;width:43px;height:43px}.mini strong{font-size:25px;letter-spacing:-1px}
-.flow{border-top:1px solid var(--line)}.flow article{position:relative}.flow .icon{margin:0 0 26px;width:60px;height:60px;background:#19191e;color:#ffb840;border:1px solid #38383d;box-shadow:none}.flow article:not(:last-child):after{content:"";position:absolute;left:80px;right:0;top:30px;height:1px;background:linear-gradient(90deg,#27272a 32%,var(--blue),#27272a 68%) 100% 0/300% 100%}
-.signup{text-align:center;background:radial-gradient(ellipse at 50% 130%,#12456688,transparent 68%),#141417;padding:80px 20px}.signup h2{margin:18px auto}.platform{margin-top:28px}.signup form{margin:20px auto 0}footer{padding:38px 0;color:#a1a1aa;font-size:14px}
-@keyframes pop{0%{transform:scale(.35);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1)}}
-@keyframes glide{0%{opacity:0;transform:translateY(-66px) rotate(9deg)}20%,55%{opacity:1;transform:rotate(-6deg)}78%,100%{transform:translateY(165px) scale(.24);opacity:0}}
-@keyframes land{0%,70%{opacity:0;transform:scale(.35)}85%{transform:scale(1.14)}94%{transform:scale(.95)}100%{opacity:1;transform:scale(1)}}
-@keyframes launch{from{transform:translateY(-8%) scale(.19);border-radius:100px;opacity:.4}}
-@keyframes grow{from{stroke-dasharray:60 100}}
-@keyframes touch{50%{transform:scale(.9);background:#adf0ff}}
-@keyframes up{from{transform:translateY(20px);opacity:0}}
-@keyframes fill{from{width:60%}}
-@keyframes swap{0%,37%{opacity:1;transform:scale(1)}50%,87%{opacity:0;transform:scale(.5)}100%{opacity:1;transform:scale(1)}}
-@keyframes flip{0%,26%,100%{transform:translateX(0)}40%,88%{transform:translateX(18px)}}
-@keyframes glow{60%{box-shadow:0 0 0 8px #52d7aa00}0%{box-shadow:0 0 0 0 #52d7aa88}}
-@keyframes connect{to{background-position:0 0}}
-.motion .import .file{animation:glide 3.6s var(--ease) both}.motion .arrive{animation:land 3.6s both}
-.motion .hydrate.active{animation:launch .68s var(--ease)}.motion .arc{animation:grow .95s 1.55s var(--ease) both}.motion .add{animation:touch .48s 1.25s}.motion .saved{animation:up .55s 2.4s both}
-.motion .home.active{animation:up .55s var(--ease)}.motion .widget .track i{animation:fill 1.1s .7s var(--ease) both}
-.motion .visual .file,.motion .morph{animation:swap 5s infinite var(--ease)}.motion .morph{animation-delay:-2.5s}.motion .switch i:after{animation:flip 4s infinite}.motion .pulse{animation:glow 1.7s infinite}.motion .flow article:not(:last-child):after{animation:connect 3s infinite linear}.motion .flow article:nth-child(2):after{animation-delay:1.4s}
-body:not(.motion) .visual .file{display:none}.motion .arrive .icon{animation:touch .42s 3.95s}.motion .switch i{animation:switchColor 4s infinite}@keyframes switchColor{0%,26%,100%{background:#55555a}40%,88%{background:var(--amber)}}
-@media(max-width:930px){.layout{grid-template-columns:1fr;padding-top:66px;gap:54px}.intro{text-align:center}.lede,form{margin-inline:auto}.eyebrow{justify-content:center}.hero:before{background:radial-gradient(ellipse 65% 30% at 50% 70%,#0e3d58aa,transparent)}.orbit{max-width:510px}.tile{padding:20px}section{padding:68px 0}}
-@media(max-width:767px){nav{height:68px}.brand{font-size:22px}.brand svg{width:32px}.tag{font-size:9px;padding:4px}.wrap{width:91%}nav .cta{font-size:13px;padding:0 12px;height:40px}nav .cta svg{display:none}h1{font-size:clamp(40px,10.5vw,64px)}.eyebrow{font-size:10px;gap:7px}.layout{padding-top:48px}.flow article:not(:last-child):after{display:none}.flow article{padding-left:68px}.flow .icon{position:absolute;left:0;width:49px;height:49px}.signup{padding:48px 16px}.pills button{padding:10px;font-size:12px}}
-@media(max-width:520px){.field{flex-wrap:wrap;padding:6px}.field input{width:calc(100% - 50px);min-height:44px}.field button{width:100%}.intro .note{max-width:300px;margin-inline:auto}.signup h2{font-size:34px}.platform button{padding:10px 12px}}
-@media(max-width:365px){.tag{font-size:8px}.brand{gap:4px!important}nav .cta{padding:0 8px}.eyebrow{letter-spacing:0}.pills button{padding:10px 8px}}
-@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:after{transition:none!important}}
-</style></head>
-<body>
-<header class="sticky top-0 z-20"><nav class="wrap flex items-center justify-between"><a href="#" class="brand flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 52 52">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plinth — Run HTML apps offline on iOS and Android</title>
+<meta name="description" content="Build with HTML, CSS and JavaScript. Run local-first mini-apps in Plinth with native SQLite, device permissions and no hosting account.">
+<script>try{document.documentElement.dataset.theme=localStorage.plinthTheme||''}catch{}</script>
+<style>
+*{box-sizing:border-box}html{--bg:#0d0e10;--panel:#151719;--fg:#f6f6f4;--dim:#abaeb6;--line:#303236;--accent:#9deace;--violet:#c2bdff;--wash:#20262a;--grid:#ffffff14;color-scheme:dark;scroll-behavior:smooth}
+html[data-theme=light]{--bg:#fafaf7;--panel:white;--fg:#17191b;--dim:#575d64;--line:#d9dddb;--accent:#076748;--violet:#594fbe;--wash:#f0f2ef;--grid:#10292821;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif;letter-spacing:-.02em}
+main,nav,footer{width:min(1080px,91%);margin:auto}button,input,a{color:inherit;font:inherit}button,a{cursor:pointer;touch-action:manipulation}button{background:none;border:none;padding:0}a{text-decoration:none}a:hover{text-decoration:underline}button:hover{color:var(--accent)}:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+nav,footer,.flex,.brand,.controls,.actions,form,.tabs{display:flex;align-items:center;gap:16px}nav,footer,.controls{justify-content:space-between}nav{height:80px;border-bottom:1px solid var(--line)}.brand{gap:9px;font-size:24px;font-weight:720;letter-spacing:-1.3px}.brand svg{width:37px}.tag,.label,code,pre,.num,.tabs,.controls{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;letter-spacing:0}
+.tag,.label{font-size:11px;letter-spacing:.09em;text-transform:uppercase}.tag{padding:4px 8px;border-radius:6px;color:var(--dim);border:1px solid var(--line)}.label{color:var(--accent)}.label:before{content:"";display:inline-block;width:7px;height:7px;background:currentColor;border-radius:50%;margin-right:9px}
+nav .flex,footer{font-size:14px;font-weight:550}#theme{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}#theme svg{width:19px}html[data-theme=light] .sun,html:not([data-theme=light]) .moon{display:none}
+.hero{text-align:center;padding:74px 0 46px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.06em;font-weight:610}h1{font-size:clamp(48px,6.6vw,90px);margin:18px 0 22px}h1 span{color:var(--accent)}p{color:var(--dim)}.hero p,#access p{max-width:655px;margin:auto;font-size:clamp(17px,1.6vw,20px);text-wrap:balance}
+.actions{justify-content:center;flex-wrap:wrap;margin-top:28px;gap:12px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:12px;border-radius:10px;border:1px solid var(--line);padding:0 20px;min-height:48px;background:var(--panel);font-weight:600;font-size:15px;transition:transform .3s,background .3s}.btn:hover{transform:translateY(-2px);text-decoration:none;background:var(--wash)}.primary,.primary:hover{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.lab{border:1px solid var(--line);border-radius:22px;background:var(--panel);overflow:hidden}.grid{display:grid;grid-template-columns:1.1fr 1fr}.editor{min-width:0;padding:28px 32px;display:flex;flex-direction:column}.top{display:flex;align-items:center;justify-content:space-between}.prompt{border-left:2px solid var(--violet);padding:0 15px;margin:24px 0;font-size:18px;line-height:1.45;letter-spacing:-.025em}.num,.controls,.tabs{color:var(--dim)}.log{margin-bottom:20px}.log div{display:flex;gap:10px;align-items:center;min-height:32px;font-size:14px}.log i{font:15px monospace;color:var(--accent);width:15px}.pending{color:var(--dim)}.pending i{color:var(--dim)}.working i{animation:pulse 1s alternate infinite}.tabs{gap:22px;border-bottom:1px solid var(--line)}.tabs button{padding:12px 0;border-bottom:2px solid transparent}.tabs [aria-pressed=true]{color:var(--fg);border-color:var(--accent)}
+pre{color:var(--violet);white-space:pre-wrap;overflow-wrap:anywhere;height:180px;overflow:auto;margin:16px 0 0}pre:after{content:"";display:inline-block;width:7px;height:14px;background:var(--accent);vertical-align:middle}
+.device{display:grid;place-items:center;padding:32px 0;position:relative;background:radial-gradient(var(--grid) 1px,transparent 1px) 0 0/16px 16px,radial-gradient(ellipse at 55% 42%,#60ba9d36,transparent 72%),var(--bg);border-left:1px solid var(--line)}
+.phone{position:relative;width:252px;height:478px;border:7px solid #141519;box-shadow:0 0 0 2px #76797d,0 25px 48px #0004;border-radius:37px;background:#202327;color:white;overflow:hidden}.phone:before{content:"";width:74px;height:18px;position:absolute;top:8px;left:50%;transform:translateX(-50%);border-radius:20px;background:#101114;z-index:2}
+.shelf{padding:48px 16px 10px}.shelf h3{font-size:23px}.file{text-align:center;margin:40px auto 36px;width:146px;background:#30353a;border:1px solid #51555b;padding:22px 8px;border-radius:16px;font:13px monospace;box-shadow:0 15px 25px #0003}.file b{display:block;color:#9deace;font-size:30px;margin-bottom:14px}.shelf small{color:#b9bec6}.apps{display:flex;justify-content:space-between;margin-top:14px}.apps div{text-align:center;font-size:11px}.apps b{display:block;background:#ccc6ff;border-radius:14px;font-size:22px;color:#312668;width:53px;line-height:53px;margin-bottom:6px}.apps div:nth-child(2) b{background:#9deace;color:#174438}.apps div:last-child b{background:#ffcc95;color:#683606}
+.shelf .launch{display:block;margin-top:32px;background:#9deace;color:#102922;border-radius:12px;width:100%;padding:11px;font-size:13px;font-weight:bold}.phone iframe{position:absolute;inset:0;width:100%;height:100%;border:0;transform-origin:50% 68%;background:#f5f4eb}
+.controls{border-top:1px solid var(--line);padding:12px 24px;flex-wrap:wrap}.controls button{min-height:40px}.controls [aria-pressed=true]{color:var(--accent)}.controls .flex{flex-wrap:wrap;gap:20px}.controls #play{color:var(--fg)}
+.links{margin-top:18px;justify-content:space-between;flex-wrap:wrap;font-size:14px;color:var(--dim)}.links a{color:var(--fg);text-decoration:underline;text-underline-offset:4px}
+section{padding:92px 0}h2{font-size:clamp(37px,4.6vw,62px);margin:16px 0 36px}.features{display:grid;grid-template-columns:repeat(2,1fr);column-gap:60px}.features article{border-top:1px solid var(--line);padding:26px 0}.features h3{font-size:23px;letter-spacing:-.035em;margin-bottom:12px}.features code{color:var(--accent);display:block;margin-bottom:12px}
+#access{text-align:center;border-block:1px solid var(--line);padding:72px 0}#access h2{margin-bottom:18px}form{max-width:530px;margin:28px auto 14px;gap:9px}input{background:var(--panel);border:1px solid var(--line);height:50px;border-radius:10px;padding:0 16px;min-width:0;flex:1}small{color:var(--dim)}small a{text-decoration:underline}footer{padding:26px 0;color:var(--dim)}
+@keyframes pulse{to{opacity:.35}}@keyframes open{from{transform:scale(.2);opacity:0;border-radius:60px}}@keyframes drop{0%,30%{transform:translateY(0)}75%{transform:translateY(153px) scale(.3);opacity:0}100%{opacity:0;transform:translateY(153px) scale(.3)}}@keyframes pop{0%,55%{transform:scale(0)}80%{transform:scale(1.14)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:no-preference){.moving iframe{animation:open .65s cubic-bezier(.22,1,.36,1)}.importing .file{animation:drop 1.9s both}.importing .trail{animation:pop 2s both}}
+.waiting .trail{visibility:hidden}.waiting .launch{visibility:hidden}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.device{border:0;border-top:1px solid var(--line)}.editor{padding:22px}.hero{padding:52px 0 34px}.features{column-gap:25px}.controls{gap:7px;padding:10px 16px}.controls .flex{gap:13px}.brand .tag{display:none}}
+@media(max-width:600px){.features{grid-template-columns:1fr}nav{height:68px}nav .flex{gap:12px}.brand{font-size:22px}h1{font-size:clamp(42px,11vw,60px)}.hero p{font-size:17px}section{padding:62px 0}.btn{padding:0 14px;font-size:14px}.actions{gap:8px}.tabs{gap:15px}.label,.tag{font-size:10px}.top .tag{padding:3px 5px}.controls{font-size:12px}.links{gap:10px}form{flex-direction:column;align-items:stretch}input{flex:auto}nav .github{display:none}.prompt{font-size:16px}pre{font-size:12px;height:186px}.editor{padding:18px}.controls .flex{gap:10px}.controls{justify-content:center}.controls button{padding:0 2px}}
+</style>
+<script>if(!document.documentElement.dataset.theme)document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'</script></head>
+<body><nav><div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="10 10 52 52">
   <rect x="16" y="31" width="29" height="25" rx="8" fill="#b5e4d7" transform="rotate(-10 16 31)"/>
   <rect x="28" y="16" width="29" height="27" rx="8" fill="#bec5ff" transform="rotate(8 28 16)"/>
   <rect x="27" y="29" width="22" height="20" rx="6" fill="#fff7ed"/>
   <circle cx="38" cy="39" r="3" fill="#3c3976"/>
 </svg>
- Plinth <span class="tag ml-1">Early preview</span></a><a class="cta" href="#waitlist">Join Waitlist <svg aria-hidden="true"   class="lucide lucide-arrow-down-right"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="m7 7 10 10" />   <path d="M17 7v10H7" /> </svg></a></nav></header>
-<main>
-<div class="hero"><div class="layout wrap grid items-center">
-<div class="intro"><div class="eyebrow">iOS &amp; Android <i></i> 100% Offline <i></i> Zero Hosting</div>
-<h1>Turn any HTML<br>file into a <span>real<br>mobile app.</span></h1>
-<p class="lede">Stop leaving great mini-apps trapped in AI chat threads and Downloads folders. Drop an HTML file into Plinth and run it offline on your phone with saved data. Home Screen icons and live widgets are coming next.</p>
-<form><div class="field"><svg aria-hidden="true"   class="lucide lucide-mail"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <rect width="20" height="16" x="2" y="4" rx="2" />   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /> </svg><input type="email" maxlength="254" required placeholder="Your email address" aria-label="Your email address" autocomplete="email"><button class="cta">Get Early Access <svg aria-hidden="true"   class="lucide lucide-arrow-right"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M5 12h14" />   <path d="m12 5 7 7-7 7" /> </svg></button></div><div class="note" role="status">Opens your email app. Send the draft to request an invite.</div></form>
+ Plinth <span class="tag">Early preview</span></div>
+<div class="flex"><a class="github" href="https://github.com/getplinthapp">GitHub ↗</a><a href="#access">Early access</a>
+<button id="theme" aria-label="Toggle color theme"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 12 3 3M4 20l3-3M17 7l3-3"/></g><path class="moon" d="M21 14A10 10 0 0 1 10 3a10 10 0 1 0 11 11Z"/></svg></button></div></nav>
+<main><div class="hero"><div class="label">Offline-first runtime · iOS &amp; Android</div>
+<h1>Build for the web.<br><span>Run on your phone.</span></h1>
+<p>Give your HTML, CSS and JavaScript a mobile home. Plinth runs your mini-apps offline with local SQLite, file access and native sharing. No hosting account required.</p>
+<div class="actions"><a href="#access" class="btn primary">Get early access ↗</a><a class="btn" href="#demo">See the workflow ↓</a></div></div>
+<div class="lab" id="demo">
+<div class="grid"><div class="editor">
+<div class="top"><div class="label">Coding agent</div><span class="tag">Simulation</span></div>
+<div class="prompt">Build a trail journal I can use without a signal. Save each hike on my phone.</div>
+<div class="log"><div><i></i>Read the Plinth developer guide</div><div><i></i>Write HTML, CSS and JavaScript</div><div><i></i>Import trail-log.html into Plinth</div><div><i></i>Open offline and save a hike</div></div>
+<div class="tabs"><button>HTML</button><button>CSS</button><button>JavaScript</button></div><pre id="code"></pre>
 </div>
-<div class="stage"><div class="orbit"></div>
-<div class="phone" aria-hidden="true"><div class="screen">
-<div class="status flex justify-between items-center"><span>9:41</span><span class="flex gap-1"><svg aria-hidden="true"   class="lucide lucide-plane"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" /> </svg> <svg aria-hidden="true"   class="lucide lucide-battery-full"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <rect width="16" height="10" x="2" y="7" rx="2" ry="2" />   <line x1="22" x2="22" y1="11" y2="13" />   <line x1="6" x2="6" y1="11" y2="13" />   <line x1="10" x2="10" y1="11" y2="13" />   <line x1="14" x2="14" y1="11" y2="13" /> </svg></span></div>
-<div class="scene shelf active"><div class="flex items-center justify-between"><h3>My apps</h3><svg aria-hidden="true"   class="lucide lucide-plus"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M5 12h14" />   <path d="M12 5v14" /> </svg></div>
-<div class="import"><div class="file"><svg aria-hidden="true"   class="lucide lucide-file-code-2"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4" />   <path d="M14 2v4a2 2 0 0 0 2 2h4" />   <path d="m5 12-3 3 3 3" />   <path d="m9 18 3-3-3-3" /> </svg> hydration.html</div></div>
-<p>On this device</p><div class="apps">
-<div><div class="icon"><svg aria-hidden="true"   class="lucide lucide-wallet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />   <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /> </svg></div>Expenses</div><div class="arrive"><div class="icon aqua"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg></div>Hydration</div><div><div class="icon mint"><svg aria-hidden="true"   class="lucide lucide-leaf"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />   <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /> </svg></div>Garden</div>
-<div><div class="icon pink"><svg aria-hidden="true"   class="lucide lucide-heart"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /> </svg></div>Habits</div><div><div class="icon purple"><svg aria-hidden="true"   class="lucide lucide-notebook"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M2 6h4" />   <path d="M2 10h4" />   <path d="M2 14h4" />   <path d="M2 18h4" />   <rect width="16" height="20" x="4" y="2" rx="2" />   <path d="M16 2v20" /> </svg></div>Notes</div><div><div class="icon gray"><svg aria-hidden="true"   class="lucide lucide-timer"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <line x1="10" x2="14" y1="2" y2="2" />   <line x1="12" x2="15" y1="14" y2="11" />   <circle cx="12" cy="14" r="8" /> </svg></div>Focus</div></div></div>
-<div class="scene hydrate"><h3>Hydration &amp; Habit</h3>
-<div class="ring"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92"/><circle class="arc" cx="100" cy="100" r="92" pathLength="100"/></svg><div class="reading"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg><strong id="amount">1,750</strong><p>of 2,500 ml</p></div></div>
-<div class="week"><span>M<b>✓</b></span><span>T<b>✓</b></span><span>W<b>✓</b></span><span>T<b>✓</b></span><span>F<b>✓</b></span><span>S<b>·</b></span><span>S<b>·</b></span></div>
-<div class="add">＋ Add 250 ml</div><div class="saved"><svg aria-hidden="true"   class="lucide lucide-circle-check"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <circle cx="12" cy="12" r="10" />   <path d="m9 12 2 2 4-4" /> </svg> Saved offline</div></div>
-<div class="scene home"><div class="widget"><div class="flex items-center gap-2 mb-3"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg> Hydration &amp; Habit</div><strong>1,750</strong> ml <span class="float-right mt-3">70%</span><div class="track"><i></i></div></div>
-<div class="apps"><div><div class="icon aqua"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg></div>Hydration</div><div><div class="icon mint"><svg aria-hidden="true"   class="lucide lucide-message-circle"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /> </svg></div>Chat</div><div><div class="icon gray"><svg aria-hidden="true"   class="lucide lucide-calendar"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M8 2v4" />   <path d="M16 2v4" />   <rect width="18" height="18" x="3" y="4" rx="2" />   <path d="M3 10h18" /> </svg></div>Calendar</div><div><div class="icon purple"><svg aria-hidden="true"   class="lucide lucide-music"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M9 18V5l12-2v13" />   <circle cx="6" cy="18" r="3" />   <circle cx="18" cy="16" r="3" /> </svg></div>Music</div><div><div class="icon"><svg aria-hidden="true"   class="lucide lucide-sun"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <circle cx="12" cy="12" r="4" />   <path d="M12 2v2" />   <path d="M12 20v2" />   <path d="m4.93 4.93 1.41 1.41" />   <path d="m17.66 17.66 1.41 1.41" />   <path d="M2 12h2" />   <path d="M20 12h2" />   <path d="m6.34 17.66-1.41 1.41" />   <path d="m19.07 4.93-1.41 1.41" /> </svg></div>Weather</div><div><div class="icon pink"><svg aria-hidden="true"   class="lucide lucide-image"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />   <circle cx="9" cy="9" r="2" />   <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" /> </svg></div>Photos</div></div>
-<div class="dock"><div class="icon mint"><svg aria-hidden="true"   class="lucide lucide-phone"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /> </svg></div><div class="icon aqua"><svg aria-hidden="true"   class="lucide lucide-compass"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />   <circle cx="12" cy="12" r="10" /> </svg></div><div class="icon gray"><svg aria-hidden="true"   class="lucide lucide-camera"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />   <circle cx="12" cy="13" r="3" /> </svg></div></div></div>
-</div></div>
-<div class="pills" role="group" aria-label="Interactive phone preview"><button aria-pressed="true">01 Drop</button><button aria-pressed="false">02 Launch</button><button aria-pressed="false">03 Pin</button><button id="motion" aria-label="Pause animations"><svg aria-hidden="true"   class="lucide lucide-pause"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <rect x="14" y="4" width="4" height="16" rx="1" />   <rect x="6" y="4" width="4" height="16" rx="1" /> </svg></button></div>
-<div class="preview" id="caption">Drop hydration.html into your app library.</div>
-</div></div></div>
-<section class="wrap"><div class="mono">01 / The missing piece</div>
-<h2>Why great mini-apps never make it to your phone.</h2>
-<div class="grid md:grid-cols-3 gap-4">
-<article class="tile"><div class="visual" aria-hidden="true"><div class="file"><svg aria-hidden="true"   class="lucide lucide-file-code-2"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4" />   <path d="M14 2v4a2 2 0 0 0 2 2h4" />   <path d="m5 12-3 3 3 3" />   <path d="m9 18 3-3-3-3" /> </svg> index.html</div><div class="morph"><div class="text-center text-xs"><div class="icon aqua"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg></div>iOS</div><div class="text-center text-xs"><div class="icon mint"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg></div>Android</div></div></div>
-<h3>Skip the server and the store.</h3><p>A personal tool shouldn’t need a domain, hosting plan or developer account. Bring a standalone file straight to your phone.</p></article>
-<article class="tile"><div class="visual"><div><div class="switch flex items-center gap-3"><svg aria-hidden="true"   class="lucide lucide-plane"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" /> </svg> Airplane mode <i></i></div><div class="flex gap-1 items-center justify-center mt-4 text-sm text-emerald-300"><span class="pulse"></span><svg aria-hidden="true"   class="lucide lucide-database"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <ellipse cx="12" cy="5" rx="9" ry="3" />   <path d="M3 5V19A9 3 0 0 0 21 19V5" />   <path d="M3 12A9 3 0 0 0 21 12" /> </svg> Saved on device</div></div></div>
-<h3>Keep working offline.</h3><p>Browser data can be cleared. With Plinth, apps can save records in a local SQLite database. Keep a backup you control, even without a cloud account.</p></article>
-<article class="tile"><div class="visual"><div class="mini"><div class="flex items-center gap-2 text-xs text-sky-300"><svg aria-hidden="true"   class="lucide lucide-droplet"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /> </svg> Daily glasses</div><div class="flex items-center justify-between mt-2"><strong><span id="cups">6</span> / 8</strong><button id="plus" aria-label="Add a glass to the widget demo">+1</button></div><div class="track"><i id="bar" style="width:75%;transition:width .4s var(--ease)"></i></div></div></div>
-<h3>One tap from home.</h3><p>Skip the hunt through old tabs. Pin a favorite tool or check a live widget at a glance. Home Screen icons and widgets are planned for Plinth.</p></article>
-</div></section>
-<section class="flow wrap"><div class="mono">02 / How it works</div><h2>From file to daily habit.</h2>
-<div class="grid md:grid-cols-3 gap-10">
-<article><div class="icon"><svg aria-hidden="true"   class="lucide lucide-code-xml"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="m18 16 4-4-4-4" />   <path d="m6 8-4 4 4 4" />   <path d="m14.5 4-5 16" /> </svg></div><h3>Create or generate</h3><p>Write a little HTML or ask ChatGPT, Claude or Cursor for a self-contained app. Save it as an HTML file or ZIP.</p></article>
-<article><div class="icon"><svg aria-hidden="true"   class="lucide lucide-folder-input"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1" />   <path d="M2 13h10" />   <path d="m9 16 3-3-3-3" /> </svg></div><h3>Import in seconds</h3><p>Choose Add in Plinth and select your file. Link imports and QR scanning are planned for the preview.</p></article>
-<article><div class="icon"><svg aria-hidden="true"   class="lucide lucide-share-2"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <circle cx="18" cy="5" r="3" />   <circle cx="6" cy="12" r="3" />   <circle cx="18" cy="19" r="3" />   <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />   <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" /> </svg></div><h3>Use and share anywhere</h3><p>Run a bundled app offline. Pass the original file to a friend while keeping your saved records on your own device.</p></article>
-</div></section>
-<section class="signup wrap scroll-mt-24" id="waitlist"><span class="tag">Early preview</span><h2>Be first to try Plinth<br>on iOS &amp; Android.</h2><p>Tell us where you’d like to try it.</p>
-<div class="platform flex justify-center gap-2" role="group" aria-label="Preview interests"><button aria-pressed="false">iOS</button><button aria-pressed="false">Android</button><button aria-pressed="false">Creator</button></div>
-<form><div class="field"><svg aria-hidden="true"   class="lucide lucide-mail"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <rect width="20" height="16" x="2" y="4" rx="2" />   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /> </svg><input type="email" maxlength="254" required placeholder="Your email address" aria-label="Your email address" autocomplete="email"><button class="cta">Join Preview List <svg aria-hidden="true"   class="lucide lucide-arrow-right"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M5 12h14" />   <path d="m12 5 7 7-7 7" /> </svg></button></div><div class="note" role="status">Opens your email app. Send the draft to request an invite.</div></form></section></main>
-<footer class="wrap flex justify-between items-center"><span>Plinth &nbsp; • &nbsp; Early Preview</span><a href="mailto:hi.plinth@gmail.com">Contact ↗</a></footer>
+<div class="device"><div class="phone"><div class="shelf"><h3>My apps</h3><div class="file"><b>&lt;/&gt;</b>trail-log.html</div><small>On this device</small><div class="apps"><div><b>≡</b>Notes</div><div class="trail"><b>△</b>Trail log</div><div><b>◷</b>Timer</div></div>
+<button class="launch">Open offline ↗</button></div><iframe hidden title="Interactive Trail log example" sandbox="allow-scripts"></iframe></div></div></div>
+<div class="controls"><div class="flex"><button>01 Guide</button><button>02 Code</button><button>03 Import</button><button>04 Run</button></div><button id="play">Pause</button></div></div>
+<div class="links flex"><span>Browser demo uses temporary data. Try “Log hike” in Run.</span><div class="flex"><a id="download" download="trail-log.html">Example HTML ↓</a><a id="guide" download="plinth-agent-guide.md">Agent guide ↓</a></div></div>
+<section><div class="label">Inside the runtime</div><h2>Local by default.</h2>
+<div class="features"><article><code>window.plinth.sqlite</code><h3>A database per installation</h3><p>Save records directly from JavaScript using parameterized SQL. Each app starts with a 50 MiB database limit, adjustable up to 500 MiB. No database server required.</p></article>
+<article><code>navigator.share()</code><h3>Native when you need it</h3><p>Use familiar web APIs to share files, take photos and copy text. Check support and handle permission requests on each device.</p></article>
+<article><code>Open offline</code><h3>Keep working without a signal</h3><p>Bundle assets in your HTML file or ZIP. Choose offline mode to restrict internet access while your app keeps running and saving locally.</p></article>
+<article><code>App details → View source code</code><h3>A sandbox for each app</h3><p>Each app runs in an isolated WebView with separate storage. You control internet access and device permissions. Review the code and install only trusted updates. Updated code can access existing records.</p></article></div></section>
+<section id="access"><div class="label">Early preview</div><h2>Try Plinth on your phone.</h2><p>Request an invite for iOS or Android.</p>
+<form><input type="email" required autocomplete="email" placeholder="you@example.com" aria-label="Your email address"><button class="btn primary">Request access ↗</button></form>
+<small id="note" role="status">Opens your email app. Send the draft to finish.</small></section>
+</main><footer><span>Plinth · Early preview</span><a href="mailto:hi.plinth@gmail.com">hi.plinth@gmail.com</a></footer>
 <script>
-const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
-const scenes=all('.scene'), buttons=all('.pills button[aria-pressed]'), motion=$('#motion');
-const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-let playing=!reduce.matches,stage=0,timer,frame,visible=true;
-function show(index){
-  clearTimeout(timer);cancelAnimationFrame(frame);
-  stage=index;
-  scenes.forEach((el,i)=>el.classList.toggle('active',i===stage));
-  buttons.forEach((el,i)=>el.setAttribute('aria-pressed',i===stage));
-  $('#caption').textContent=['Drop hydration.html into your app library.','Add 250 ml and save your progress offline.','Home Screen preview · Pinning and widgets planned.'][stage];
-  document.body.classList.toggle('motion',playing);
-  motion.setAttribute('aria-label',playing?'Pause animations':'Play animations');
-  motion.innerHTML=playing?'<svg aria-hidden="true"   class="lucide lucide-pause"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <rect x="14" y="4" width="4" height="16" rx="1" />   <rect x="6" y="4" width="4" height="16" rx="1" /> </svg>':'<svg aria-hidden="true"   class="lucide lucide-play"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <polygon points="6 3 20 12 6 21 6 3" /> </svg>';
-  if(!playing||!visible||document.hidden){$('#amount').textContent='1,750';return}
-  if(stage===1){
-    const start=performance.now();
-    function tick(t){
-      const n=Math.max(0,Math.min(1,(t-start-1550)/900));
-      $('#amount').textContent=Math.round(1500+250*n).toLocaleString('en-US');
-      if(n<1)frame=requestAnimationFrame(tick);
-    }tick(start);
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+$('#theme').onclick=()=>{
+ const root=document.documentElement;
+ root.dataset.theme=root.dataset.theme==='light'?'dark':'light';
+ try{localStorage.plinthTheme=root.dataset.theme}catch{}
+};
+const hike=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="plinth:name" content="Trail log"><meta name="plinth:permissions" content="sqlite">
+<title>Trail log</title>
+<style>
+body{font:14px system-ui;background:#f5f4eb;color:#172e28;margin:0 auto;max-width:480px}
+header{display:flex;justify-content:space-between;padding:42px 16px 10px;font-size:20px;font-weight:750;letter-spacing:-1px}
+svg{display:block;width:100%}
+main{padding:14px 16px}
+label{display:block;font-size:12px;font-weight:650;margin:0 0 5px}
+input,button{width:100%;font:16px system-ui;padding:10px;border:1px solid #cbcec6;border-radius:10px;box-sizing:border-box;background:white;color:#182d26}
+button{background:#145647;color:white;font-weight:600;margin-top:8px;cursor:pointer}
+p,li{font-size:12px}p{color:#335847;margin:8px 0}
+ul{padding:0;margin:0;list-style:none}li{border-top:1px solid #c9d4cf;padding:8px 0;overflow-wrap:anywhere}
+</style>
+<header>Trail log <span>△</span></header>
+<svg viewBox="0 0 300 134" aria-label="Sunlit mountain peaks"><rect width="300" height="134" fill="#c4dfdc"/><circle cx="215" cy="46" r="28" fill="#ffbb64"/><path fill="#7caaa5" d="M0 98L63 36 92 53 135 9 245 117 300 53V134H0Z"/><path fill="#f7f6ef" d="M98 47L135 9 177 50 142 33 133 45 121 35Z"/><path fill="#3d7770" d="M0 49L98 112 165 70 220 98 300 36V134H0Z"/><path fill="#174c40" d="M0 76Q90 86 143 120Q216 80 300 87V134H0Z"/><path fill="#e7cc93" d="M106 134Q188 118 193 99Q186 120 143 134Z"/></svg>
+<main><label for="trail">Trail name</label>
+<input id="trail" maxlength="70" placeholder="Enter a trail">
+<button>Log hike</button>
+<p role="status"></p><ul></ul></main>
+<script>
+const db = window.plinth?.sqlite;
+const input = document.querySelector('input');
+const save = document.querySelector('button');
+const statusLine = document.querySelector('p');
+const list = document.querySelector('ul');
+const demo = window.top !== window && !db;
+const sample = ['Pine Ridge','Cedar Falls'];
+function draw(names) {
+ list.replaceChildren();
+ for (const name of names){
+  const row = document.createElement('li');
+  row.textContent = name;
+  list.append(row);
+ }
+}
+async function refresh(){
+ const result = await db.query(
+  'SELECT name FROM hikes ORDER BY id DESC LIMIT 20'
+ );
+ draw(result.rows.map(row=>row[0]));
+}
+async function logHike(name){
+ await db.execute(
+  'INSERT INTO hikes (name) VALUES (?)',
+  [name]
+ );
+}
+let ready=false;
+async function init(){
+ await db.execute('CREATE TABLE IF NOT EXISTS hikes (id INTEGER PRIMARY KEY, name TEXT NOT NULL)');
+ ready=true;
+ await refresh();
+}
+save.onclick=async()=>{
+ const name=input.value.trim();
+ if(!name){input.focus();return}
+ if(!db && !demo){statusLine.textContent='Open in Plinth to use SQLite.';return}
+ save.disabled=true;
+ let written=false;
+ try{
+  if(db){
+   if(!ready)await init();
+   await logHike(name);
+   written=true;
+   input.value='';
+   await refresh();
+   statusLine.textContent='Saved on this device';
+  }else{
+   sample.unshift(name);draw(sample);
+   input.value='';statusLine.textContent='Added · Demo only';
   }
-  timer=setTimeout(()=>show((stage+1)%3),4600);
+ }catch{statusLine.textContent=written?'Saved. Reopen to refresh.':'Could not save. Check SQLite access.'}
+ finally{save.disabled=false}
+};
+if(demo){
+ input.value='Summit Lake';draw(sample);
+ statusLine.textContent='Offline · Sample hikes';
+ window.addEventListener('message',e=>{
+  if(e.source===parent && e.data==='run' && sample.length===2 && input.value==='Summit Lake')save.click();
+ });
+}else if(db){
+ save.disabled=true;
+ init().catch(()=>statusLine.textContent='Check SQLite access and retry.').finally(()=>save.disabled=false);
+}else statusLine.textContent='Open in Plinth for SQLite storage.';
+<\/script></html>`;
+const guide=`# Plinth developer guide · Quick start for coding agents
+
+Build a mobile-first, standalone HTML file with inline CSS, JavaScript and assets. For multiple files, place index.html at the ZIP root. Keep the bundle below 50 MiB. Do not depend on hosting, remote scripts or service workers.
+
+Declare only necessary permissions in the HTML head. For Trail log:
+<meta name="plinth:permissions" content="sqlite">
+Use window.plinth?.sqlite in the main document. Await db.execute(sql, params) to write, db.query(sql, params) for reads and db.batch([...]) for atomic writes. Bind parameters. Query rows are arrays. Paginate large datasets. Keep drafts on failure and show errors for denied access or full storage. Never claim a write succeeded before it did.
+
+Use standard browser APIs first and check availability. Only request device access after a relevant user action. Render user text using textContent. Never embed credentials. Test offline, reopen, deny permissions and verify old records on update. Preserve the database schema or migrate safely. Back up before updating the same installation.
+
+Example source follows.
+
+`+hike;
+for(const [selector,data,type] of [['#download',hike,'text/html'],['#guide',guide,'text/markdown']]){
+ $(selector).href=URL.createObjectURL(new Blob([data],{type}));
 }
-buttons.forEach((b,i)=>b.onclick=()=>show(i));
-motion.onclick=()=>{playing=!playing;show(stage)};
-reduce.onchange=()=>{playing=!reduce.matches;show(stage)};
-document.onvisibilitychange=()=>show(stage);
-show(0);
-new IntersectionObserver(([e])=>{visible=e.isIntersecting;show(stage)}).observe($('.phone'));
-let cups=6;
-function glass(){
-  cups=cups===8?0:cups+1;
-  $('#cups').textContent=cups;$('#bar').style.width=cups*12.5+'%';
-  $('#plus').textContent=cups===8?'↺':'+1';
-  $('#plus').setAttribute('aria-label',cups===8?'Reset widget demo':'Add a glass to the widget demo');
+const frame=$('iframe'),tabs=all('.tabs button'),steps=all('.controls .flex button'),log=all('.log div');
+frame.srcdoc=hike;
+const fragments=[hike.slice(hike.indexOf('<label'),hike.indexOf('</main>')),hike.match(/button\{background[^}]+\}/)[0].replaceAll(';',';\n  '),hike.slice(hike.indexOf('async function logHike'),hike.indexOf('let ready'))];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let running=!reduced.matches,stage=0,timers=[],visible=true;
+function delay(fn,time){timers.push(setTimeout(fn,time))}
+function code(i,type=false){
+
+ tabs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ const text=fragments[i];
+ $('#code').textContent=type?'':text;
+ if(type)for(let j=1;j<=20;j++)delay(()=>$('#code').textContent=text.slice(0,Math.ceil(j*text.length/20)),j*42);
 }
-$('#plus').onclick=glass;
-let manual=false;
-$('#plus').addEventListener('click',()=>manual=true);
-setInterval(()=>{if(playing&&!document.hidden&&!manual){glass();$('#plus').animate([{transform:'scale(.85)'},{transform:'scale(1)'}],300)}},3200);
-const interests=all('.platform button');
-interests.forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');reset()});
-function reset(){
-  all('form').forEach(f=>{f.classList.remove('ready');f.querySelector('button').innerHTML=f.original;f.querySelector('.note').textContent='Opens your email app. Send the draft to request an invite.'});
+function render(){
+ timers.forEach(clearTimeout);timers=[];
+ const active=running&&visible&&!document.hidden;
+ $('#play').textContent=running?'Ⅱ Pause':stage===3?'↻ Replay':'▶ Play';
+ steps.forEach((b,i)=>b.setAttribute('aria-pressed',stage===i));
+ log.forEach((row,i)=>{
+  row.className=i>stage?'pending':i===stage&&active?'working':'';
+  row.firstChild.textContent=i>stage?'○':i===stage&&active?'›':'✓';
+ });
+ $('.phone').className='phone '+(stage<2?'waiting':stage===2&&active?'importing':active?'moving':'');
+ frame.hidden=stage!==3;
+ $('.shelf').hidden=stage===3;
+ code(stage===0?0:stage===1&&active?0:2,stage===1&&active);
+ if(stage===0){
+  tabs.forEach(b=>b.setAttribute('aria-pressed','false'));
+  $('#code').textContent='Plinth developer guide.md\n\n→ Bundle all assets offline\n→ Declare SQLite access\n→ Bind parameters on write\n→ Keep drafts if saving fails';
+ }
+ if(!active)return;
+ if(stage===1){delay(()=>code(1,true),1450);delay(()=>code(2,true),2900)}
+ if(stage===3){
+  delay(()=>frame.contentWindow.postMessage('run','*'),1750);
+  delay(()=>{running=false;render()},3450);
+ }else delay(()=>{stage++;render()},[3000,4900,3200][stage]);
 }
-all('form').forEach(f=>{
-  const button=f.querySelector('button');
-  f.original=button.innerHTML;
-  f.oninput=reset;
-  f.onsubmit=e=>{
-    e.preventDefault();
-    const email=f.querySelector('input').value.trim();
-    const choice=interests.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.textContent).join(', ');
-    const message='Please add me to the Plinth early preview list.\nEmail: '+email+'\nInterests: '+(choice||'Any platform');
-    const url='mailto:hi.plinth@gmail.com?subject=Plinth%20early%20preview&body='+encodeURIComponent(message);
-    f.classList.add('ready');button.innerHTML='<svg aria-hidden="true"   class="lucide lucide-check"   xmlns="http://www.w3.org/2000/svg"   width="24"   height="24"   viewBox="0 0 24 24"   fill="none"   stroke="currentColor"   stroke-width="2"   stroke-linecap="round"   stroke-linejoin="round" >   <path d="M20 6 9 17l-5-5" /> </svg> Draft ready';
-    f.querySelector('.note').innerHTML='Send the draft to finish. No email app? Write to <a href="mailto:hi.plinth@gmail.com">hi.plinth@gmail.com</a>.';
-    location.href=url;
-  };
-});
+function select(i){running=false;stage=i;render()}
+tabs.forEach((button,i)=>button.onclick=()=>{select(1);code(i)});
+steps.forEach((button,i)=>button.onclick=()=>select(i));
+$('.launch').onclick=()=>select(3);
+$('#play').onclick=()=>{
+ if(!running&&stage===3){stage=0;frame.srcdoc=hike}
+ running=!running;render()
+};
+reduced.onchange=()=>{running=!reduced.matches;render()};
+document.onvisibilitychange=()=>{if(running)render()};
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(running)render()}).observe($('.lab'));
+render();
+$('form').onsubmit=e=>{
+ e.preventDefault();
+ const email=$('input').value.trim();
+ $('#note').innerHTML='Send the draft to finish, or email <a href="mailto:hi.plinth@gmail.com">hi.plinth@gmail.com</a>.';
+ location.href='mailto:hi.plinth@gmail.com?subject=Plinth%20early%20access&body='+encodeURIComponent('Please invite me to the Plinth preview. My email is '+email);
+};
 </script></body></html>
